@@ -1,0 +1,4 @@
+Google Doc From The Lab: https://docs.google.com/document/d/1Jr5zKaqkAub1sK4NcKVPqOY1v6V2NF2IkwFutsrHJiI/edit?usp=sharing 
+
+In this lab we used the tool called volatility to view the contents of a memory dump. To access the tool we used the tool inside of the windows command prompt. In this lab we found, what the data and time of when the file was created, how many handles are in firefox, the process id for firefox, the hashes for the user Sarah and some other things too. We used the command dir to find what the memory dump file in the folder so we can run it in volatility, dir is the command for directory which shoes which files are in a folder inside of command prompt. I learned how to do dump a file like this and see what is in it and the users in it this lab was really cool. 
+the ideas and statements presented in the summary paragraph are important because it shows how to do the things that I mentioned.

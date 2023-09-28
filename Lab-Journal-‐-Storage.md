@@ -25,3 +25,4 @@ SSD 100TB (https://hexus.net/tech/news/storage/144040-nimbus-data-shares-pricing
 The SSD has a write speed of 460 mbps while the HDD has a write speed of 2.28GBps. The SSD uses 8-16 watts while the HDD uses 1.2-6.8 watts. 
 
 -Briefly describe the difference between SAN and NAS. Storage Area Network vs. Network-attached storage.
+SAN is a shared pool of storage that can be accessed by anyone on the network, SAN stands for storage area network. NAS is a network attached storage, this storage system is for files only and it lets people work together over the network. 

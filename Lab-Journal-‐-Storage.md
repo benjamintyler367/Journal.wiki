@@ -22,6 +22,6 @@ HDD 22TB (https://www.westerndigital.com/products/internal-drives/wd-red-pro-sat
 
 SSD 100TB (https://hexus.net/tech/news/storage/144040-nimbus-data-shares-pricing-50tb-100tb-exadrive-ssds/) 
 
-The SSD has a write speed of 460 mbps while the HDD has a write speed of 2.28GBps.
+The SSD has a write speed of 460 mbps while the HDD has a write speed of 2.28GBps. The SSD uses 8-16 watts while the HDD uses 1.2-6.8 watts. 
 
 -Briefly describe the difference between SAN and NAS. Storage Area Network vs. Network-attached storage.

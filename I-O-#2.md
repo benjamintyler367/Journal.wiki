@@ -1,0 +1,1 @@
+In this lab I was reviewed on basic Linux commands such as Sudo, Pwd, cd, touch, echo, cat, >, >>, ls, mk, cp, rm, grep, |, tail, tail -n, tail | grep, head, cut -d and history. In the Lab I was showed how to measure general I/O stats, Measuring I/O latency in Disks and Testing RAM I/O. 

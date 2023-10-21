@@ -24,57 +24,57 @@ Here are 5 good Apache analysis tools with websites attached.
 AWStats:
 
 Features:
-* Generates detailed and visually appealing reports in HTML format.
-*Provides statistics on website visitors, popular pages, referring sites, search engine keywords, and more.
-*Supports multiple log file formats, including Apache, Nginx, IIS, and others.
-*Can process and analyze historical log data.
-*Offers geolocation data to show where your visitors are coming from.
-*Supports user authentication and access control for generated reports.
+Generates detailed and visually appealing reports in HTML format.
+Provides statistics on website visitors, popular pages, referring sites, search engine keywords, and more.
+Supports multiple log file formats, including Apache, Nginx, IIS, and others.
+Can process and analyze historical log data.
+Offers geolocation data to show where your visitors are coming from.
+Supports user authentication and access control for generated reports.
 Website: [AWStats](http://www.awstats.org/)
 
 
 Webalizer:
 
 Features:
-*Produces HTML reports with detailed statistics about web server usage.
-*Offers information on visitors, page views, hits, user agents, and more.
-*Supports multiple log file formats, including Apache and NCSA Common Log format.
-*Provides graphical representation of data.
-*Allows you to customize report output using templates.
-*Lightweight and fast log analyzer.
+Produces HTML reports with detailed statistics about web server usage.
+Offers information on visitors, page views, hits, user agents, and more.
+Supports multiple log file formats, including Apache and NCSA Common Log format.
+Provides graphical representation of data.
+Allows you to customize report output using templates.
+Lightweight and fast log analyzer.
 Website: [Webalizer](http://www.webalizer.org/)
 
 
 GoAccess:
 
 Features:
-*A command-line log analyzer that provides real-time monitoring and interactive reports.
-*Displays live statistics as well as generates HTML, JSON, and CSV reports.
-*Supports various log formats, including Apache, Nginx, and CloudFront.
-*Offers various data presentation options, including a terminal UI.
-*Allows filtering and focusing on specific aspects of log data.
-*Highly customizable and extendable with configuration options.
+A command-line log analyzer that provides real-time monitoring and interactive reports.
+Displays live statistics as well as generates HTML, JSON, and CSV reports.
+Supports various log formats, including Apache, Nginx, and CloudFront.
+Offers various data presentation options, including a terminal UI.
+Allows filtering and focusing on specific aspects of log data.
+Highly customizable and extendable with configuration options.
 GitHub Repository: [GoAccess](https://github.com/allinurl/goaccess)
 
 
 Logwatch:
 
 Features:
-*A log file analysis and reporting tool that can analyze various log files, including Apache access and error logs.
-*Generates daily summary reports via email, summarizing log activity.
-*Customizable via configuration files to include/exclude specific log entries.
-*Supports a wide range of log formats and log file locations.
-*Easy to set up and run as a scheduled task.
+A log file analysis and reporting tool that can analyze various log files, including Apache access and error logs.
+Generates daily summary reports via email, summarizing log activity.
+Customizable via configuration files to include/exclude specific log entries.
+Supports a wide range of log formats and log file locations.
+Easy to set up and run as a scheduled task.
 GitHub Repository: [Logwatch](https://github.com/logcheck/logwatch)
 
 
 Piwik (now Matomo):
 
 Features:
-*Originally known as Piwik, Matomo is a web analytics platform that offers both open-source and hosted versions.
-*Tracks user activity with JavaScript tags and can also import log files for analysis.
-*Provides detailed reports on user behavior, including page views, visits, goals, and e-commerce.
-*Offers features for segmentation, custom reports, and A/B testing.
-*Supports GDPR compliance and data privacy features.
-*Can be extended with plugins for additional functionality.
+Originally known as Piwik, Matomo is a web analytics platform that offers both open-source and hosted versions.
+Tracks user activity with JavaScript tags and can also import log files for analysis.
+Provides detailed reports on user behavior, including page views, visits, goals, and e-commerce.
+Offers features for segmentation, custom reports, and A/B testing.
+Supports GDPR compliance and data privacy features.
+Can be extended with plugins for additional functionality.
 Website: [Matomo](https://matomo.org/)

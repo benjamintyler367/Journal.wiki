@@ -3,8 +3,8 @@ In this lab we learned more basic scripting. We used 3 scripts in this lab.
 The first script we made asked us for our name and then said "nice to meet you _name_" 
 
 ``
-#!/bin/bash
-# A simple script
+_#_!/bin/bash
+_#_ A simple script
 
 echo -e "please enter your name: "
 read name
@@ -16,13 +16,13 @@ The second script gives you the weather through the terminal. The code for it is
 The third one we did was a python script that translated English to pig Latin through the terminal. Here is the code of it:
 
 ``
-# latin_translator.py 
+_#_ latin_translator.py 
 
-#request user for input
+_#_ request user for input
 user_input = input("Input text to translate to pig latin: ")
 print("User Text: ", user_input)
 
-# This step breaks the words into a list
+_#_ This step breaks the words into a list
 updated_user_input = user_input.split(' ')
 
 for j in updated_user_input:

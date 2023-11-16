@@ -4,7 +4,7 @@ A forensic image is an image of some sort of storage medium that is a bit by bit
 
 Question-2:  What is "proprietary forensic image format" and what is "raw forensic image format"?
 A proprietary forensic format requires a specific software to read that image format. A raw image format is a format that is a bit by bit copy of the computer image. 
-[source](https://www.sciencedirect.com/topics/computer-science/proprietary format#:~:text=A%20proprietary%20format%20relies%20on,that%20format%20and%20lost%20forever.)
+[source](https://www.sciencedirect.com/topics/computer-science/proprietaryformat#:~:text=A%20proprietary%20format%20relies%20on,that%20format%20and%20lost%20forever.)
 [source](https://www.raedts.biz/forensics/forensics-101-forensic-image/#:~:text=The%20RAW%20image%20format%20is,stored%20in%20the%20image%20files.)
 
 Question-3: What is a write-blocker and how is it used during imaging a hard disk?
